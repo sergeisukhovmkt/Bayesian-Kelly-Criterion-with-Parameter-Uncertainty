@@ -4,9 +4,9 @@
 
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)](https://www.python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Paper](https://img.shields.io/badge/SSRN-6542019-orange)](https://ssrn.com/abstract=6195358)
+[![Paper](https://img.shields.io/badge/SSRN-6195358-orange)](https://ssrn.com/abstract=6195358)
 
-> Sukhov, S. (2026). *Bayesian Kelly Criterion with Parameter Uncertainty: A Robust Framework for Position Sizing Under Estimation Risk.* Working Paper. [SSRN 6542019](https://ssrn.com/abstract=6195358)
+> Sukhov, S. (2026). *Bayesian Kelly Criterion with Parameter Uncertainty: A Robust Framework for Position Sizing Under Estimation Risk.* Working Paper. [SSRN 6195358](https://doi.org/10.2139/ssrn.6195358)
 
 ---
 
@@ -93,8 +93,8 @@ bayesian-kelly/
 ## Installation
 
 ```bash
-git clone https://github.com/ssukhov/bayesian-kelly.git
-cd bayesian-kelly
+git clone https://github.com/sergeisukhovmkt/Bayesian-Kelly-Criterion-with-Parameter-Uncertainty.git
+cd Bayesian-Kelly-Criterion-with-Parameter-Uncertainty
 pip install -r requirements.txt
 ```
 
